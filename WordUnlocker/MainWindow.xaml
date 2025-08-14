@@ -1,0 +1,29 @@
+﻿<Window x:Class="WordUnlocker.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WordUnlocker"
+        mc:Ignorable="d"
+        Title="Word Unlocker" SizeToContent="WidthAndHeight" ResizeMode="NoResize">
+    <Grid Margin="4" Height="30" Width="400">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="50"></ColumnDefinition>
+            <ColumnDefinition Width="50"></ColumnDefinition>
+            <ColumnDefinition Width="50"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <TextBox Grid.Column="0" 
+                 IsReadOnly="True" 
+                 Name="FileNameTextBox"
+                 VerticalContentAlignment="Center"></TextBox>
+        <Button Grid.Column="1" Name="BrowseButton" Click="BrowseButton_Click">Browse</Button>
+        <Button Grid.Column="2" Name="UnlockButton" Click="UnlockButton_Click">Unlock</Button>
+        <Label Grid.Column="3" 
+               HorizontalContentAlignment="Center"
+               VerticalContentAlignment="Center"
+               Foreground="ForestGreen"
+               Visibility="Hidden"
+               Name="DoneLabel">Done!</Label>
+    </Grid>
+</Window>

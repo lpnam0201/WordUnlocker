@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordUnlocker", "WordUnlocker\WordUnlocker.csproj", "{7A7E8915-EC42-489F-98EC-8BB23FEF053A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WordUnlockerImpl", "WordUnlockerImpl\WordUnlockerImpl.csproj", "{D5A2A4E1-1F35-4048-83D5-B6E75E0542AD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7A7E8915-EC42-489F-98EC-8BB23FEF053A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7A7E8915-EC42-489F-98EC-8BB23FEF053A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7A7E8915-EC42-489F-98EC-8BB23FEF053A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7A7E8915-EC42-489F-98EC-8BB23FEF053A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D5A2A4E1-1F35-4048-83D5-B6E75E0542AD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5A2A4E1-1F35-4048-83D5-B6E75E0542AD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5A2A4E1-1F35-4048-83D5-B6E75E0542AD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5A2A4E1-1F35-4048-83D5-B6E75E0542AD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E3E92925-3044-4BBC-94C6-D27868E128FD}
+	EndGlobalSection
+EndGlobal
